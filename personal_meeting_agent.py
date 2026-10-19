@@ -298,6 +298,7 @@ def process_completed_runs(runs: dict) -> None:
 def main() -> None:
     validate_configuration()
     now = datetime.now(timezone.utc)
+    log.info("Agent started | LIVE_MODE=%s | CALENDAR_SYNC_ENABLED=%s", LIVE_MODE, CALENDAR_SYNC_ENABLED)
     meetings = load_json(MEETINGS_FILE, []) if MEETINGS_FILE.exists() else []
     if CALENDAR_SYNC_ENABLED:
         calendar_meetings = get_calendar_meetings(now)
