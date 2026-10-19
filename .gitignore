@@ -1,0 +1,10 @@
+.env
+credentials.json
+gmail_token.json
+calendar_token.json
+runs.json
+meetings.json
+summaries/
+logs/
+__pycache__/
+.venv/
